@@ -1,0 +1,23 @@
+HTTrack3.52-0 launched on Fri, 11 Dec 2026 11:53:05 at https://www.lidipl.com/ +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2%f#f -F "Mozilla/5.0 (compatible; HTTrack/3.x; +https://www.httrack.com/)" -%F "<!-- Mirrored from {url} by HTTrack Website Copier/3.x [XR&CO], {date} -->" -%l "en, *" https://www.lidipl.com/ -O1 "C:\Downloaded Web Sites\LIDIPL" +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+11:54:00	Error: 	"Not Found" (404) at link https://www.lidipl.com/xmlrpc.html (from https://www.lidipl.com/)
+11:54:00	Error: 	"Not Found" (404) at link https://www.lidipl.com/index.html (from https://www.lidipl.com/)
+11:54:00	Error: 	"Not Found" (404) at link https://www.lidipl.com/feed/index.html (from https://www.lidipl.com/)
+11:54:00	Error: 	"Not Found" (404) at link https://www.lidipl.com/comments/feed/index.html (from https://www.lidipl.com/)
+11:54:21	Error: 	"Not Found" (404) at link https://www.lidipl.com/wp-content/uploads/sites/16/2014/11/motivational-background.jpg (from https://www.lidipl.com/)
+11:54:23	Error: 	"Not Found" (404) at link https://www.lidipl.com/xmlrpc0db0.html?rsd (from https://www.lidipl.com/)
+11:54:27	Error: 	"Not Found" (404) at link https://www.lidipl.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js (from https://www.lidipl.com/)
+11:54:27	Error: 	"Not Found" (404) at link https://www.lidipl.com/_%25%3d pathToPlugin %25.html (from https://www.lidipl.com/)
+11:54:27	Error: 	"Not Found" (404) at link https://www.lidipl.com/adminpanel/public/news/WhatsApp (from https://www.lidipl.com/)
+11:54:27	Error: 	"Not Found" (404) at link https://www.lidipl.com/www.lidipl.com (from https://www.lidipl.com/)
+11:54:28	Error: 	"Not Found" (404) at link https://www.lidipl.com/TweenLite.js (from https://www.lidipl.com/wp-content/plugins/essential-grid/public/assets/js/jquery.themepunch.tools.minc1b4.js?ver=2.0.5)
+11:54:28	Error: 	"Not Found" (404) at link https://www.lidipl.com/webfont.js (from https://www.lidipl.com/wp-content/plugins/essential-grid/public/assets/js/jquery.themepunch.essential.minc1b4.js?ver=2.0.5)
+
+HTTrack Website Copier/3.52-0 mirror complete in 1 minutes 25 seconds : 133 links scanned, 120 files written (19058661 bytes overall) [17350137 bytes received at 204119 bytes/sec], 2569867 bytes transferred using HTTP compression in 64 files, ratio 31%
+(12 errors, 0 warnings, 0 messages)
